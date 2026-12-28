@@ -1,0 +1,6 @@
+# Make GitHub's language bar reflect the real source code (SQL + Python).
+# The generated dashboard embeds base64 images and would otherwise be
+# counted as the biggest "HTML" file in the repo.
+*.sql                    linguist-detectable linguist-language=SQL
+outputs/*.html           linguist-generated
+*.html                   linguist-generated

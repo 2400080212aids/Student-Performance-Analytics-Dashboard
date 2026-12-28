@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+
+# Generated data (recreate with scripts/generate_data.py)
+data/*.csv
+
+# Generated analysis tables (recreate with scripts/analysis.py)
+outputs/*.csv
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
